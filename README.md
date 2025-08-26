@@ -1,4 +1,4 @@
-**API de Tickets de Suporte**
+## API de Tickets de Suporte
 
 A API de Tickets de Suporte Técnico possibilita gerenciar o ciclo de atendimento, permitindo criar tickets para registrar solicitações, atualizar informações de tickets existentes, listar todos os tickets com filtro por status e alterar o status, incluindo a opção de encerramento quando resolvido.
 
