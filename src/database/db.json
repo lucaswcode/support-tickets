@@ -1,0 +1,13 @@
+{
+  "tickets": [
+    {
+      "id": "56d0de91-8c19-442f-8034-26100aa13159",
+      "equipment": "Monitor",
+      "description": "Monitor com uma faixa preta na tela.",
+      "user_name": "Lucas",
+      "status": "open",
+      "create_at": "2025-08-26T13:49:57.814Z",
+      "updated_at": "2025-08-26T13:49:57.814Z"
+    }
+  ]
+}
